@@ -1,0 +1,2 @@
+# Rghscr
+School Management System
